@@ -1,0 +1,24 @@
+###
+GET http://my-app.test/api/notes
+Accept: application/json
+
+###
+POST http://my-app.test/api/notes
+Accept: application/json
+Content-Type: application/json
+
+{"description": "Нотатка створена через API"}
+
+###
+PUT http://my-app.test/api/notes/3
+Accept: application/json
+Content-Type: application/json
+
+{"description": "Нотатка змінена через API"}
+
+###
+POST http://my-app.test/api/notes
+Accept: application/json
+Content-Type: application/json
+
+{"description": "abc"}
